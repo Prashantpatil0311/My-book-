@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Meri Personal Kitab</title>
+
+<!-- PageFlip Library -->
+<script src="https://unpkg.com/page-flip/dist/js/page-flip.browser.js"></script>
+
+<style>
+body{
+    margin:0;
+    background: linear-gradient(135deg,#e3e3e3,#cfcfcf);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family: Arial, sans-serif;
+}
+
+#book{
+    width:350px;
+    height:500px;
+}
+
+.page{
+    background:white;
+    padding:25px;
+    box-sizing:border-box;
+    border:1px solid #ddd;
+}
+
+.cover{
+    background:#222;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    font-size:26px;
+    font-weight:bold;
+}
+
+h2{
+    margin-top:0;
+    color:#333;
+}
+
+img{
+    width:100%;
+    border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="book">
+
+    <!-- Cover -->
+    <div class="page cover">
+        📖 Meri Personal Kitab
+        <small style="font-size:14px;margin-top:10px;">By Your Name</small>
+    </div>
+
+    <!-- Pages -->
+    <div class="page">
+        <h2>About Me</h2>
+        <p>Yahan apne baare me likho. Ye tumhari personal website hai.</p>
+    </div>
+
+    <div class="page">
+        <h2>Meri Kahani</h2>
+        <p>Apni life story ya journey likh sakte ho.</p>
+    </div>
+
+    <div class="page">
+        <h2>Mere Goals</h2>
+        <p>Mere sapne aur future plans...</p>
+    </div>
+
+    <div class="page">
+        <h2>Gallery</h2>
+        <img src="https://picsum.photos/300/200" />
+    </div>
+
+    <div class="page">
+        <h2>Skills</h2>
+        <p>HTML, CSS, JavaScript, Designing...</p>
+    </div>
+
+    <div class="page">
+        <h2>My Friends</h2>
+        <p>Dost aur yaadein...</p>
+    </div>
+
+    <div class="page">
+        <h2>Quotes</h2>
+        <p>"Kabhi haar mat mano."</p>
+    </div>
+
+    <div class="page">
+        <h2>Contact</h2>
+        <p>Email: example@gmail.com<br>Instagram: @username</p>
+    </div>
+
+    <!-- Back Cover -->
+    <div class="page cover">
+        ❤️ Thank You
+    </div>
+
+</div>
+
+<script>
+const pageFlip = new St.PageFlip(
+    document.getElementById("book"),
+    {
+        width: 350,
+        height: 500,
+        showCover: true,
+        mobileScrollSupport: true,
+        maxShadowOpacity: 0.5
+    }
+);
+
+pageFlip.loadFromHTML(document.querySelectorAll(".page"));
+</script>
+
+</body>
+</html>
